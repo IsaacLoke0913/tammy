@@ -1,0 +1,22 @@
+Sora seller dashboard
+
+Open Sora-Seller.html in a modern browser for a standalone demo. The source files are also included. Open index.html from the extracted folder to edit and test the source, or serve that folder with a local static server.
+
+Select Products, then Edit to change the sample bottle. Set prices by size and enter counts for every color and size. Active products appear in Preview store. Drafts stay hidden. Uploaded product photos are shared across the product’s colors.
+
+Open Settings to change the brand name, currency, story and shipping text. The currency setting changes the label without converting prices. Clear example orders removes the built-in sales history while keeping orders you created.
+
+Choose Preview store, add a bottle to the bag and place a test order. Go to Orders to change its status. Canceling an order restores stock for matching variants. Sales and customer totals exclude canceled orders.
+
+The sample saves changes in the current browser on the current device. Use Save a copy from the hosted or standalone version to download an editable HTML snapshot of saved data before switching devices. The snapshot includes the dashboard and sample order history. Keep it private.
+
+The store does not collect payments, process live orders, sync between devices or connect to a shipping provider. Use sample customer names only.
+
+Source files
+index.html contains the page shell.
+seller.js and seller.css control the dashboard.
+shop.js and store.css control the shopper preview.
+data.js defines the sample data, browser storage, inventory and order calculations.
+sora.png is the sample photo.
+
+If you change the code, open index.html to see the edits. The standalone HTML is a separate copy.
